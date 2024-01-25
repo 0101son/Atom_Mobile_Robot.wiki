@@ -1,5 +1,25 @@
 # Turtlebot3Controller
 시스템 조종을 위해 제일 먼저 컨트롤러에서 값을 받아옵니다.
+> 요약:
+```
+graph LR
+    A[Start] --> B{rc100_.available()}
+    B -- No --> A
+    B -- Yes --> C[rc100_.readData()]
+    C --> D{Parse Received Data}
+    D -->|RC100_BTN_U| E[Increase lin_x]
+    D -->|RC100_BTN_D| F[Decrease lin_x]
+    D -->|RC100_BTN_L| G[Increase ang_z]
+    D -->|RC100_BTN_R| H[Decrease ang_z]
+    D -->|RC100_BTN_6| I[Set lin_x to const_cmd_vel_ <br> Set ang_z to 0]
+    D -->|RC100_BTN_5| J[Set lin_x to 0 <br> Set ang_z to 0]
+    D -->|No Button Pressed| K[Keep lin_x and ang_z]
+    E & F & G & H & I & J & K --> L[Constrain lin_x and ang_z]
+    L --> M[Assign to get_cmd_vel]
+    M --> N[End]
+
+
+```
 ### rc100_
 ![rc-100a_product](https://github.com/0101son/Atom_Mobile_Robot/assets/46102205/b1af79a6-9d61-4b2c-8875-4e22d6272299)
 [RC-100A 컨트롤러]
