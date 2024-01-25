@@ -4,8 +4,10 @@
 ![d_V3AOY8dr](https://github.com/0101son/Atom_Mobile_Robot/assets/46102205/837bc870-8983-4e3f-9f86-00cd09193bd9)
 
 ### rc100_
-![rc-100a_product](https://github.com/0101son/Atom_Mobile_Robot/assets/46102205/b1af79a6-9d61-4b2c-8875-4e22d6272299)
-[RC-100A 컨트롤러]
+
+![rc-100_01](https://github.com/0101son/Atom_Mobile_Robot/assets/46102205/6eb742aa-46cd-4a94-82f2-a06effa3a9df)
+
+[RC-100A 컨트롤러와 수신기]
 - RC-100A 컨트롤러의 수신기 모듈을 위한 클래스인 RC100의 인스턴스 입니다.
 - .readData(): 수신기 입력을 uint16_t로 받아 옵니다. rc100 컨트롤러의 입력은 모두 버튼(1/0)으로, uint16_t의 각 비트에 저장됩니다.
 
