@@ -8,6 +8,11 @@ enum MortorLocation{
   MOTOR_NUM_MAX
 };
 
+enum VelocityType{
+  LINEAR = 0,
+  ANGULAR,
+  TYPE_NUM_MAX
+};
 ```
 첫 번째 상수 LEFT에는 0이 할당되고, 그 다음 상수는 이전 값에 1을 더한 값을 갖습니다. 따라서 RIGHT는 1, MOTOR_NUM_MAX는 2가 됩니다.
 
