@@ -24,9 +24,10 @@ static float goal_velocity_from_rc100[MortorLocation::MOTOR_NUM_MAX] = {0.0, 0.0
 
 
 # Turtlebot3Controller::getRCdata
-요약: 시스템 조종을 위해 컨트롤러에서 값을 받아와 처리한 뒤, *get_cmd_vel에 저장합니다.
+요약: 시스템 조종을 위해 컨트롤러에서 값을 받아와 처리한 뒤, *get_cmd_vel (즉, goal_velocity)에 저장합니다.
 
-![d_V3AOY8dr](https://github.com/0101son/Atom_Mobile_Robot/assets/46102205/837bc870-8983-4e3f-9f86-00cd09193bd9)
+![d_9h1XPMdH](https://github.com/0101son/Atom_Mobile_Robot/assets/46102205/201be79f-c0f1-4d1c-a378-9333a950574e)
+
 
 ### rc100_
 
