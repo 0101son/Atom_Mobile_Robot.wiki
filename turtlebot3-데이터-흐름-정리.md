@@ -19,7 +19,7 @@ MortorLocation은 모터의 위치(왼쪽/오른쪽)을 나타내는 열거형 �
 ```c++
 static float goal_velocity_from_rc100[MortorLocation::MOTOR_NUM_MAX] = {0.0, 0.0};
 ```
-실제 작동에 사용되는 goal(reference) 속도 및 조향각을 저장하는 배열입니다.
+컨트롤러를 사용한 주행에 사용되는 goal(reference) 속도 및 조향각을 저장하는 배열입니다.
 그 외의 goal_velocity_from_cmd, goal_velocity_from_button은 디버그용 입니다.
 (이후로 goal_velocity_from_rc100를 goal_velocity 라고 부르겠습니다)
 
