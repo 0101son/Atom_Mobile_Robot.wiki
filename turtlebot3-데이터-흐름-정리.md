@@ -1,7 +1,7 @@
 # Turtlebot3Controller
-요약: 시스템 조종을 위해 제일 먼저 컨트롤러에서 값을 받아와 처리한 뒤, *get_cmd_vel에 저장합니다.
+요약: 시스템 조종을 위해 컨트롤러에서 값을 받아와 처리한 뒤, *get_cmd_vel에 저장합니다.
 
-![d_HDDhJgyM](https://github.com/0101son/Atom_Mobile_Robot/assets/46102205/2ea80780-2cab-4497-842e-dbe4dab43d74)
+![d_V3AOY8dr](https://github.com/0101son/Atom_Mobile_Robot/assets/46102205/837bc870-8983-4e3f-9f86-00cd09193bd9)
 
 ### rc100_
 ![rc-100a_product](https://github.com/0101son/Atom_Mobile_Robot/assets/46102205/b1af79a6-9d61-4b2c-8875-4e22d6272299)
