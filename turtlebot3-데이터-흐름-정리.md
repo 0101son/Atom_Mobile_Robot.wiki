@@ -1,5 +1,4 @@
-# variables
-### Enums
+# Enums
 ```h
 enum MortorLocation{
   LEFT = 0,
@@ -62,3 +61,22 @@ get_cmd_vel[1] = ang_z; // 조향(angular z) 각도
 ```
 여기서 lin_x와 ang_z는 버튼의 입력 여부, 입력 시간을 통해 계산한 값입니다.
 이때 계산 결과가 reference 범위를 넘지 않도록 constrain() 함수를 사용하여 제한합니다.
+
+# ControlItemVariables
+`ControlItemVariables` 구조체는 로봇의 다양한 제어 및 상태 정보를 저장하는 데 사용됩니다. 제어 reference(목표값)와 feedback(피드백, 실제 상태)과 관련된 구성 요소를 분석해보겠습니다.
+
+1. **제어 Reference (목표값)**:
+   - `cmd_vel_linear[3]`: 선형 속도 명령값을 저장합니다. 이 배열은 로봇의 x, y, z 축에 대한 선형 속도 명령을 포함합니다. 일반적으로 x축 선형 속도(`cmd_vel_linear[0]`)만 사용됩니다.
+   - `cmd_vel_angular[3]`: 각속도 명령값을 저장합니다. 이 배열은 로봇의 x, y, z 축에 대한 각속도 명령을 포함합니다. 일반적으로 z축 각속도(`cmd_vel_angular[2]`)만 사용됩니다.
+   - `joint_goal_position`: 조인트의 목표 위치를 저장합니다. 조인트별로 목표 위치값을 포함합니다.
+   - `joint_goal_current`: 조인트의 목표 전류(토크 제어시 사용)를 저장합니다. 조인트별로 목표 전류값을 포함합니다.
+
+2. **Feedback (피드백, 실제 상태)**:
+   - `present_position[MortorLocation::MOTOR_NUM_MAX]`: 모터의 현재 위치를 저장합니다. 이 배열은 로봇의 각 모터(왼쪽, 오른쪽)의 현재 위치를 포함합니다.
+   - `present_velocity[MortorLocation::MOTOR_NUM_MAX]`: 모터의 현재 속도를 저장합니다. 이 배열은 로봇의 각 모터(왼쪽, 오른쪽)의 현재 속도를 포함합니다.
+   - `present_current[MortorLocation::MOTOR_NUM_MAX]`: 모터의 현재 전류를 저장합니다. 이 배열은 로봇의 각 모터(왼쪽, 오른쪽)의 현재 전류를 포함합니다.
+   - `joint_present_position`: 조인트의 현재 위치를 저장합니다. 조인트별로 현재 위치값을 포함합니다.
+   - `joint_present_velocity`: 조인트의 현재 속도를 저장합니다. 조인트별로 현재 속도값을 포함합니다.
+   - `joint_present_current`: 조인트의 현재 전류를 저장합니다. 조인트별로 현재 전류값을 포함합니다.
+
+이 구조체는 로봇의 목표 상태(제어 reference)와 실제 상태(feedback)를 모두 포함하고 있어, 로봇의 제어 시스템에서 중요한 역할을 합니다. 제어 시스템은 이 정보를 사용하여 로봇의 움직임을 계획하고, 명령을 내리며, 실제 성능을 모니터링하고, 필요한 경우 시스템을 조정할 수 있습니다.
