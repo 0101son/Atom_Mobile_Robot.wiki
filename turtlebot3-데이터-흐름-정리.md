@@ -13,7 +13,20 @@
 
 ### getRCdata(float *get_cmd_vel)
 이 메서드를 실행시키면 rc100_.readData()로 값을 uint16_t형식의 데이터를 받아옵니다.
-값의 각 비트로부터 버튼값을 parsing하여 저장합니다. 입력받은 float 배열 포인터인 get_cmd_vel에 다음과 같은 순서로 저장합니다.
+값의 각 비트로부터 버튼값을 parsing하여 저장합니다.
+각 버튼의 인덱스를 정리하면 다음과 같습니다:
+
+| 버튼        | 인덱스 값 (uint16_t) |
+|------------|------------------|
+| RC100_BTN_U | 1                |
+| RC100_BTN_D | 2                |
+| RC100_BTN_L | 4                |
+| RC100_BTN_R | 8                |
+| ...        | ...              |
+| RC100_BTN_5 | 256              |
+| RC100_BTN_6 | 512              |
+
+입력받은 float 배열 포인터인 get_cmd_vel에 다음과 같은 순서로 저장합니다.
 ```C++
 lin_x = constrain(lin_x, min_lin_vel_, max_lin_vel_);
 ang_z = constrain(ang_z, min_ang_vel_, max_ang_vel_);
