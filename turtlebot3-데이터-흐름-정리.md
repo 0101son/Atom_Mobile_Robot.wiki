@@ -1,4 +1,4 @@
-# Turtlebot3Controller
+# Turtlebot3Controller::getRCdata
 요약: 시스템 조종을 위해 컨트롤러에서 값을 받아와 처리한 뒤, *get_cmd_vel에 저장합니다.
 
 ![d_V3AOY8dr](https://github.com/0101son/Atom_Mobile_Robot/assets/46102205/837bc870-8983-4e3f-9f86-00cd09193bd9)
