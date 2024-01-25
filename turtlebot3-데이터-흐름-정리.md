@@ -1,25 +1,26 @@
-
-
 # variables
-```C++
+### Enums
+```h
 enum MortorLocation{
   LEFT = 0,
-  RIGHT,
-  MOTOR_NUM_MAX
+  RIGHT, // = 1
+  MOTOR_NUM_MAX // = 2
 };
 
 enum VelocityType{
   LINEAR = 0,
-  ANGULAR,
-  TYPE_NUM_MAX
+  ANGULAR, // = 1
+  TYPE_NUM_MAX // = 2
 };
 ```
-첫 번째 상수 LEFT에는 0이 할당되고, 그 다음 상수는 이전 값에 1을 더한 값을 갖습니다. 따라서 RIGHT는 1, MOTOR_NUM_MAX는 2가 됩니다.
+Enum의 첫 번째 상수 LEFT에는 0이 할당되고, 그 다음 상수는 이전 값에 1을 더한 값을 갖습니다. 따라서 RIGHT는 1, MOTOR_NUM_MAX는 2가 됩니다.
+MortorLocation은 모터의 위치(왼쪽/오른쪽)을 나타내는 열거형 변수로, 이 시스템은 총 두개의 모터를 가지고 있습니다.
 
 ```c++
 static float goal_velocity_from_rc100[MortorLocation::MOTOR_NUM_MAX] = {0.0, 0.0};
 ```
-
+실제 작동에 사용되는 goal(reference) 속도 및 조향각을 저장하는 배열입니다.
+그 외의 goal_velocity_from_cmd, goal_velocity_from_button은 디버그용 입니다.
 
 
 # Turtlebot3Controller::getRCdata
