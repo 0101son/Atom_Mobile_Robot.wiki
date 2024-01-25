@@ -1,3 +1,22 @@
+
+
+# variables
+```C++
+enum MortorLocation{
+  LEFT = 0,
+  RIGHT,
+  MOTOR_NUM_MAX
+};
+
+```
+첫 번째 상수 LEFT에는 0이 할당되고, 그 다음 상수는 이전 값에 1을 더한 값을 갖습니다. 따라서 RIGHT는 1, MOTOR_NUM_MAX는 2가 됩니다.
+
+```c++
+static float goal_velocity_from_rc100[MortorLocation::MOTOR_NUM_MAX] = {0.0, 0.0};
+```
+
+
+
 # Turtlebot3Controller::getRCdata
 요약: 시스템 조종을 위해 컨트롤러에서 값을 받아와 처리한 뒤, *get_cmd_vel에 저장합니다.
 
