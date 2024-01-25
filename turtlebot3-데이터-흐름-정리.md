@@ -9,7 +9,7 @@
 
 [RC-100A 컨트롤러와 수신기]
 - RC-100A 컨트롤러의 수신기 모듈을 위한 클래스인 RC100의 인스턴스 입니다.
-- .readData(): 수신기 입력을 uint16_t로 받아 옵니다. rc100 컨트롤러의 입력은 모두 버튼(1/0)으로, uint16_t의 각 비트에 저장됩니다.
+- .readData(): 수신기 입력을 uint16_t로 받아 옵니다. RC100 컨트롤러의 입력은 모두 버튼(1/0)으로, uint16_t의 각 비트에 저장됩니다.
 
 ### getRCdata(float *get_cmd_vel)
 이 메서드를 실행시키면 rc100_.readData()로 값을 uint16_t형식의 데이터를 받아옵니다.
@@ -26,7 +26,7 @@
 | RC100_BTN_5 | 256              |
 | RC100_BTN_6 | 512              |
 
-입력받은 float 배열 포인터인 get_cmd_vel에 다음과 같은 순서로 저장합니다.
+버튼 입력을 처리하여 reference값를 얻은 후, 파라미터로 입력받은 float 배열 포인터인 get_cmd_vel에 다음과 같은 순서로 저장합니다.
 ```C++
 lin_x = constrain(lin_x, min_lin_vel_, max_lin_vel_);
 ang_z = constrain(ang_z, min_ang_vel_, max_ang_vel_);
