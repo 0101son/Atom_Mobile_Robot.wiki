@@ -20,7 +20,6 @@ static float goal_velocity_from_rc100[MortorLocation::MOTOR_NUM_MAX] = {0.0, 0.0
 ```
 컨트롤러를 사용한 주행에 사용되는 goal(reference) 속도 및 조향각을 저장하는 배열입니다.
 그 외의 goal_velocity_from_cmd, goal_velocity_from_button은 디버그용 입니다.
-(이후로 goal_velocity_from_rc100를 goal_velocity 라고 부르겠습니다)
 
 # Turtlebot3Controller::getRCdata
 요약: 시스템 조종을 위해 컨트롤러에서 값을 받아와 처리한 뒤, *get_cmd_vel (즉, goal_velocity)에 저장합니다.
