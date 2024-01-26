@@ -6,11 +6,6 @@ enum MortorLocation{
   MOTOR_NUM_MAX // = 2
 };
 
-enum VelocityType{
-  LINEAR = 0,
-  ANGULAR, // = 1
-  TYPE_NUM_MAX // = 2
-};
 ```
 Enum의 첫 번째 상수 LEFT에는 0이 할당되고, 그 다음 상수는 이전 값에 1을 더한 값을 갖습니다. 따라서 RIGHT는 1, MOTOR_NUM_MAX는 2가 됩니다.
 MortorLocation은 모터의 위치(왼쪽/오른쪽)을 나타내는 열거형 변수로, 이 시스템은 총 두개의 모터를 가지고 있습니다.
